@@ -1,15 +1,15 @@
 {
-  "version": "0.6.3-1",
-  "notes": "自动构建自上游 v0.6.3，含飞牛统一网关补丁。产物 x86_64 与 ARM64，glibc≤2.36；已校验 Web UI 嵌入、架构与可执行性。",
+  "version": "0.6.4-1",
+  "notes": "自动构建自上游 v0.6.4，含飞牛统一网关补丁。产物 x86_64 与 ARM64，glibc≤2.36；已校验 Web UI 嵌入、架构与可执行性。",
   "assets": {
     "x86_64": {
-      "file": "https://ghfast.top/https://github.com/hanshantao/ps5-dump-forge-fpk-build/releases/download/v0.6.3-1/ps5-dump-forge-x86_64.0.6.3-1",
-      "sha256": "d2419d1e385676b94860e557193fc1542a912bf6b08d6f2d5564aedac5205e68",
-      "size": 13966648
+      "file": "https://ghfast.top/https://github.com/hanshantao/ps5-dump-forge-fpk-build/releases/download/v0.6.4-1/ps5-dump-forge-x86_64.0.6.4-1",
+      "sha256": "db0ca59848b883450f3706001704bfb81bc655f355c51e86f8ad5bf22e7d239f",
+      "size": 13976568
     },
     "arm64": {
-      "file": "https://ghfast.top/https://github.com/hanshantao/ps5-dump-forge-fpk-build/releases/download/v0.6.3-1/ps5-dump-forge-arm64.0.6.3-1",
-      "sha256": "ef8f0da695a6a6d6bd20876c61b76a6e45fb31e0e8d96b1f6e397a837d88117c",
+      "file": "https://ghfast.top/https://github.com/hanshantao/ps5-dump-forge-fpk-build/releases/download/v0.6.4-1/ps5-dump-forge-arm64.0.6.4-1",
+      "sha256": "ae1d5f570f5047a1b954c405797d38f5c3126e34b4a0ee3ff265c700813ce01a",
       "size": 12065280
     }
   }
